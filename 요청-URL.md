@@ -3,7 +3,7 @@
 엔드포인트: POST /api/members/signup
 
 ### 아이디 찾기
-엔드포인트: POST /api/members/find-username
+엔드포인트: POST /api/members/find
 
 ### 비밀번호 찾기
 엔드포인트: POST /api/members/reset-password
