@@ -1,8 +1,8 @@
 ## 사용자 (Member)
-### 회원가입
+### 회원가입✔️
 엔드포인트: POST /api/members/signup
 
-### 아이디 찾기
+### 아이디 찾기✔️
 엔드포인트: POST /api/members/find-account
 
 ### 비밀번호 찾기
