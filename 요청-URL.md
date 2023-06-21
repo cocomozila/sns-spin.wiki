@@ -14,8 +14,11 @@
 ### 비밀번호 찾기
 엔드포인트: POST /api/members/reset-password
 
-### 프로필 수정
-엔드포인트: PUT /api/members/profile
+### 프로필 보기
+엔드포인트: PUT /api/members/{userId}/profile
+
+### 내 프로필 수정
+엔드포인트: PUT /api/members/{userId}/edit
 
 ### 비밀번호 수정
 엔드포인트: PUT /api/members/change-password
