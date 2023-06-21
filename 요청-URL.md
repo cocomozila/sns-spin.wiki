@@ -2,6 +2,12 @@
 ### 회원가입✔️
 엔드포인트: POST /api/members/signup
 
+### 로그인
+엔드포인트: POST /api/members/login
+
+### 로그아웃
+엔드포인트: POST /api/members/logout
+
 ### 아이디 찾기✔️
 엔드포인트: POST /api/members/find-account
 
