@@ -5,7 +5,7 @@
 ### 로그인✔️
 엔드포인트: POST /api/members/login
 
-### 로그아웃
+### 로그아웃✔️
 엔드포인트: POST /api/members/logout
 
 ### 아이디 찾기✔️
