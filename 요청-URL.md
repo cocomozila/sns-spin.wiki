@@ -15,7 +15,7 @@
 엔드포인트: POST /api/members/find-password
 
 ### 프로필 보기
-엔드포인트: PUT /api/members/{userId}/profile
+엔드포인트: PUT /api/members/{userId}
 
 ### 내 프로필 수정
 엔드포인트: PUT /api/members/{userId}/edit
