@@ -11,8 +11,8 @@
 ### 아이디 찾기✔️
 엔드포인트: POST /api/members/find-account
 
-### 비밀번호 찾기
-엔드포인트: POST /api/members/reset-password
+### 비밀번호 찾기✔️
+엔드포인트: POST /api/members/find-password
 
 ### 프로필 보기
 엔드포인트: PUT /api/members/{userId}/profile
