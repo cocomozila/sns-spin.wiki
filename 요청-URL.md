@@ -20,7 +20,7 @@
 ### 내 프로필 수정
 엔드포인트: PUT /api/members/{userId}/edit
 
-### 비밀번호 수정
+### 비밀번호 수정✔️
 엔드포인트: PUT /api/members/change-password
 
 ### 사용자 검색
