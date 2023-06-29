@@ -38,7 +38,7 @@
 엔드포인트: GET /api/posts/refresh-feed
 
 ### Post 작성
-엔드포인트: POST /api/posts/create
+엔드포인트: POST /api/posts/write
 
 ### Post 삭제
 엔드포인트: DELETE /api/posts/:postId
