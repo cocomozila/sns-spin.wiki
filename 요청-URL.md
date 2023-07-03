@@ -37,14 +37,14 @@
 ### 피드 새로고침
 엔드포인트: GET /api/posts/refresh-feed
 
-### Post 작성
-엔드포인트: POST /api/posts/write
+### Post 작성✔️
+엔드포인트: POST /api/posts/upload
 
 ### Post 삭제
-엔드포인트: DELETE /api/posts/:postId
+엔드포인트: DELETE /api/posts/{postId}
 
 ### Post 수정
-엔드포인트: PUT /api/posts/:postId
+엔드포인트: PUT /api/posts/{postId}
 
 ### Post 좋아요
 엔드포인트: POST /api/posts/:postId/like
