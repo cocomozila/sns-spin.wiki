@@ -26,7 +26,7 @@
 ### 사용자 검색
 엔드포인트: GET /api/members/search
 
-### 회원탈퇴
+### 회원탈퇴✔️
 엔드포인트: DELETE /api/members/delete-account
 
 ## 게시물 (Post)
