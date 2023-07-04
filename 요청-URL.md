@@ -1,17 +1,17 @@
 ## 사용자 (Member)
-### 회원가입✔️
+### 회원가입✔️✔️
 엔드포인트: POST /api/members/signup
 
-### 로그인✔️
+### 로그인✔️✔️
 엔드포인트: POST /api/members/login
 
-### 로그아웃✔️
+### 로그아웃✔️✔️
 엔드포인트: POST /api/members/logout
 
-### 아이디 찾기✔️
+### 아이디 찾기✔️✔️
 엔드포인트: POST /api/members/find-account
 
-### 비밀번호 찾기✔️
+### 비밀번호 찾기✔️✔️
 엔드포인트: POST /api/members/find-password
 
 ### 프로필 보기
@@ -20,7 +20,7 @@
 ### 내 프로필 수정
 엔드포인트: PUT /api/members/{userId}/edit
 
-### 비밀번호 수정✔️
+### 비밀번호 수정✔️✔️
 엔드포인트: PUT /api/members/change-password
 
 ### 사용자 검색
@@ -57,7 +57,7 @@
 
 ## 팔로우
 
-### 사용자 팔로우
+### 사용자 팔로우✔️
 엔드포인트: POST /api/follows/:userId/follow
 
 ### 사용자 팔로우 취소
