@@ -57,10 +57,10 @@
 
 ## 팔로우
 
-### 사용자 팔로우✔️
+### 사용자 팔로우✔️✔️
 엔드포인트: POST /api/follows/:userId/follow
 
-### 사용자 팔로우 취소
+### 사용자 팔로우 취소✔️✔️
 엔드포인트: DELETE /api/follows/:userId/unfollow
 
 ### 팔로워 목록 조회
