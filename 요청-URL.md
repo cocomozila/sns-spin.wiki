@@ -63,7 +63,7 @@
 ### 사용자 팔로우 취소✔️✔️
 엔드포인트: DELETE /api/follows/:userId/unfollow
 
-### 팔로워 목록 조회
+### 팔로워 목록 조회✔️
 엔드포인트: GET /api/follows/followers
 
 ## 알람
