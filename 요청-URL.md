@@ -40,7 +40,7 @@
 ### Post 작성✔️
 엔드포인트: POST /api/posts/upload
 
-### Post 삭제
+### Post 삭제✔️
 엔드포인트: DELETE /api/posts/{postId}
 
 ### Post 수정
