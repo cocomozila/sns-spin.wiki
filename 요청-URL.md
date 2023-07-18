@@ -43,7 +43,7 @@
 ### Post 삭제✔️✔️
 엔드포인트: DELETE /api/posts/{postId}
 
-### Post 수정
+### Post 수정✔️✔️
 엔드포인트: PUT /api/posts/{postId}
 
 ### Post 좋아요
