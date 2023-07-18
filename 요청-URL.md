@@ -52,9 +52,6 @@
 ### Post 좋아요 취소
 엔드포인트: DELETE /api/posts/:postId/like
 
-### Post에 사진 첨부
-엔드포인트: POST /api/posts/:postId/attach-photo
-
 ## 팔로우
 
 ### 사용자 팔로우✔️✔️
