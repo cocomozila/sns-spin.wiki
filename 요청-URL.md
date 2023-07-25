@@ -46,10 +46,10 @@
 ### Post 수정✔️✔️
 엔드포인트: PUT /api/posts/{postId}
 
-### Post 좋아요✔️
+### Post 좋아요✔️✔️
 엔드포인트: POST /api/posts/:postId/like
 
-### Post 좋아요 취소✔️
+### Post 좋아요 취소✔️✔️
 엔드포인트: DELETE /api/posts/:postId/like
 
 ## 팔로우
